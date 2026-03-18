@@ -2,7 +2,7 @@ export const products = [
 
   {
     id: 1,
-    name: "Bellam Sunundalu",
+    name: "Bellam Sunundalu @ 1kg",
     price: 720,
     image: `${process.env.PUBLIC_URL || ""}/images/bellam-sunndalu.jpeg`,
     category: "Sweets",
@@ -11,7 +11,7 @@ export const products = [
 
   {
     id: 2,
-    name: "Bellam Gavalu",
+    name: "Bellam Gavalu @ 1kg",
     price: 280,
     image: `${process.env.PUBLIC_URL || ""}/images/gavvalu_sweet_900x.webp`,
     category: "Sweets",
@@ -20,7 +20,7 @@ export const products = [
 
   {
     id: 3,
-    name: "Hot Cashew",
+    name: "Hot Cashew @ 1kg",
     price: 1000,
     image: `${process.env.PUBLIC_URL || ""}/images/hot-cashew.jpeg`,
     category: "Dry Fruits",
@@ -29,7 +29,7 @@ export const products = [
 
   {
     id: 4,
-    name: "Karam Boondi",
+    name: "Karam Boondi @ 1kg",
     price: 350,
     image: `${process.env.PUBLIC_URL || ""}/images/karaboondi.webp`,
     category: "Snacks",
@@ -38,7 +38,7 @@ export const products = [
 
   {
     id: 5,
-    name: "Avakaya",
+    name: "Avakaya @ 1kg",
     price: 600,
     image: `${process.env.PUBLIC_URL || ""}/images/Avakai_Avakaya.jpg`,
     category: "Pickles",
@@ -47,8 +47,8 @@ export const products = [
 
   {
     id: 6,
-    name: "Bellam Avakaya",
-    price: 200,
+    name: "Bellam Avakaya @ 1kg",
+    price: 400,
     image: `${process.env.PUBLIC_URL || ""}/images/bellam-avakaya.webp`,
     category: "Pickles",
     description: "Sweet taste with a hint of spice"
@@ -56,8 +56,8 @@ export const products = [
 
   {
     id: 7,
-    name: "Magai",
-    price: 350,
+    name: "Magai @ 1kg",
+    price: 600,
     image: `${process.env.PUBLIC_URL || ""}/images/Magaya.jpg`,
     category: "Pickles",
     description: "Tasty Cut Mango Pickle"
@@ -65,8 +65,8 @@ export const products = [
 
   {
     id: 8,
-    name: "Lemon Pickle",
-    price: 450,
+    name: "Lemon Pickle @ 1kg",
+    price: 400,
     image: `${process.env.PUBLIC_URL || ""}/images/Lemon.jpg`,
     category: "Pickles",
     description: "Sour and Tangy Lemon Pickle"
@@ -74,8 +74,8 @@ export const products = [
 
   {
     id: 9,
-    name: "Kandi Podi",
-    price: 200,
+    name: "Kandi Podi @ 1kg",
+    price: 600,
     image: `${process.env.PUBLIC_URL || ""}/images/Kandi-Podi.jpg`,
     category: "Powders",
     description: "Andhra Special Powder"
